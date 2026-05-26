@@ -1,0 +1,123 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #F4F4F6;
+    text-align: center;
+    font-size: 1.5vw;
+    font-family: Garamond, serif;
+}
+/* PS:. Make sure to make the site responsive!*/
+/* containers */
+.menu{
+    background-image: url(https://images.template.net/516346/Elegant-Menu-Background-Template-edit-online.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: contain;
+    padding-bottom: 20%;
+    padding-top: 11%;
+    color: rgb(255, 245, 186);
+    width: 59%;
+    margin: auto;
+}
+.textInfo{
+    margin-top: 2%;
+    text-align: left;
+    padding-left: 9%;
+}
+.textInfo2{
+    margin-top: 4%;
+    text-align: right;
+    padding-right: 9%;
+}
+nav{
+    padding: 1%;
+    text-align: center;
+    background-color: #05081c;
+    border: 1px solid #000000;
+    border-bottom-left-radius: 100%;
+    border-bottom-right-radius: 100%;
+    margin-bottom: 5%;
+    width: 75%;
+    top: 0;
+    z-index: 1;
+    position: sticky;
+    display: inline-block;
+    color: #eed399;
+}
+footer{
+    background-color: #060a24;
+    border: 1px solid grey;
+    padding: 20px 0px;
+    color: #eed399;
+}
+/* text */
+a{
+    transition: 0.25s;
+    text-decoration: none;
+    color: rgb(255, 245, 186);
+}
+a:hover{
+    transition: 0.25s;
+    background-color: rgba(255, 245, 186, 0.249);
+    padding:10px 20px;
+    border-radius: 25%;
+}
+nav > a{
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 35%;
+    color: #eed399;
+}
+nav > a:hover{
+    transition: 0.25s;
+    background-color: rgba(255, 255, 255, 0.083);
+    color: white;
+    border-radius: 10%;
+}
+.textInfo > p{
+    font-size: 1.5vw;
+    margin-top: -5%;
+}
+.textInfo > h4{
+    font-size: 2.25vw;
+}
+.textInfo2 > p{
+    font-size: 1.5vw;
+    margin-top: -5%;
+}
+.textInfo2 > h4{
+    font-size: 2.5vw;
+}
+#price{
+    margin-top: -1%;
+}
+/* images */
+
+/* EXTRA */
+.menu2{
+    background-image: url(https://images.template.net/516346/Elegant-Menu-Background-Template-edit-online.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: contain;
+    padding-bottom: 20%;
+    padding-top: 12%;
+    color: rgb(255, 245, 186);
+    width: 25%;
+    margin: auto;
+    font-size: 0.9vw;
+}
+.menu2 > h1{
+    margin-top: -15%;
+}
+.menu3{
+    background-image: url(https://img.freepik.com/premium-vector/floral-frame-border-background-vintage-square-shape_311875-1902.jpg);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: contain;
+    padding-bottom: 20%;
+    padding-top: 12%;
+    color: rgb(255, 245, 186);
+    width: 35%;
+    margin: auto;
+    font-size: 0.9vw;
+}
